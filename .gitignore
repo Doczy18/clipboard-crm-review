@@ -1,0 +1,10 @@
+__pycache__/
+*.sqlite*
+.env
+*.log
+
+*.zip
+*.csv
+*.jsonl
+*.mp4
+*.webm

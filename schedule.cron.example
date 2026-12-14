@@ -1,0 +1,4 @@
+# Daily at 07:00 local time on the machine. Run scans only; no CRM writes.
+# The environment must provide BELLHAVEN_TOKEN from a secret store.
+# Keep the same working directory and state path as the review app.
+0 7 * * * cd /path/to/clipboard-review && /usr/bin/python3 review.py scan >>scan.log 2>&1
